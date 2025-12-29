@@ -1,0 +1,119 @@
+.Dark-theme{
+    background-image: url("Assets/Diwalibg.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    color:aliceblue;
+
+#diwali{
+    height: 250px;
+    border-radius: 50%;
+}
+h1{
+    font-family: monospace;
+    font-size: 5vh;
+    font-weight: bold;
+    color:wheat;
+    text-shadow: 2px 1px whitesmoke;
+    text-decoration: underline;
+}
+p{
+    color:rgb(229, 142, 11);
+    font-family: Montserrat;
+    font-size: 2.25vh;
+}
+.phead{
+    color:deeppink;
+}
+.content{
+    display:flex;
+    flex-direction: row-reverse;
+    align-items: start;
+    margin:10px;
+}
+.list{
+    display: inline-block;
+    font-family: Montserrat;
+    font-style: italic;
+    font-size: 1rem;
+    color: wheat;
+    vertical-align:top;
+}
+.list a{
+    color:rgb(83, 248, 83);
+}
+.floating-button{
+    position: fixed;
+    border-radius: 50%;
+    bottom: 20px;
+    right:20px;
+    height: 50px;
+    width:50px;
+    background-color: rgba(247, 246, 246, 0.715);
+    border:none;
+    box-shadow: 2px 5px 10px rgba(0,0,0,0.1);
+    cursor: pointer;
+    text-align: center;
+}
+}
+
+
+
+.Light-theme{
+    background-image: url("Assets/Diwali_mandala.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    color:aliceblue;
+
+#diwali{
+    height: 250px;
+    border-radius: 50%;
+}
+h1{
+    font-family: monospace;
+    font-size: 5vh;
+    font-weight: bold;
+    color:rgba(123,80,47,0.56);
+    text-shadow: 2px 1px whitesmoke;
+    text-decoration: underline;
+}
+p{
+    color:rgb(5, 223, 252);
+    font-family: Montserrat;
+    font-size: 2.25vh;
+}
+.phead{
+    color:bisque;
+}
+.content{
+    display:flex;
+    flex-direction: row-reverse;
+    align-items: start;
+    margin:10px;
+}
+.list{
+    display: inline-block;
+    font-family: Montserrat;
+    font-style: italic;
+    font-size: 1rem;
+    color: rgb(88, 253, 6);
+    vertical-align: top;  
+}
+.list a{
+    color:slategrey
+}
+.floating-button{
+    position: fixed;
+    border-radius: 50%;
+    bottom: 20px;
+    right:20px;
+    height: 50px;
+    width:50px;
+    background-color: rgb(10, 7, 7);
+    border:none;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    cursor: pointer;
+    text-align: center;
+}
+}
